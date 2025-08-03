@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Convite de Aniversário - Camila</title>
+ <style>
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Open+Sans:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-size: cover;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #6a1b9a;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(135deg, rgba(255,240,245,0.85), rgba(255,220,240,0.85));
+  z-index: 0;
+}
+
+header {
+  position: relative;
+  font-family: 'Pacifico', cursive;
+  font-size: 2.8em;
+  color: #c2185b;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+  z-index: 1;
+}
+
+.slideshow-container {
+  position: relative;
+  width: 90%;
+  max-width: 380px;
+  height: 500px;
+  margin-bottom: 25px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  background-color: #fff;
+  z-index: 1;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.slide.active {
+  opacity: 1;
+  z-index: 2;
+}
+
+.button-confirmar {
+  margin-top: 20px;
+  padding: 14px 30px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(to right, #ff6f91, #ff94c2);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  font-family: 'Open Sans', sans-serif;
+  z-index: 1;
+}
+
+.button-confirmar:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #ec407a, #f06292);
+}
+
+.content {
+  margin-top: 30px;
+  padding: 25px 20px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  max-width: 600px;
+  font-size: 1.15em;
+  line-height: 1.7;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  display: none;
+  animation: fadeIn 1s ease forwards;
+  z-index: 1;
+}
+
+.content h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2em;
+  color: #ad1457;
+  margin-bottom: 15px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+
+
+</head>
+<body>
+
+  <header>25 primaveras da Camila</header>
+
+  <div class="slideshow-container">
+    <!-- Slides -->
+    <div class="slide active"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.39.33_23523e7f.jpg" alt=""></div>
+    <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.52_6bc69bcd.jpg" alt=""></div>
+    <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.49_3bece693.jpg" alt=""></div>
+     <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.51_4667a15c.jpg" alt=""></div>
+     <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.51_1170a5d3.jpg" alt=""></div>
+     <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_b4a0a81f.jpg" alt=""></div>
+     <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_afa79a6a.jpg" alt=""></div>
+     <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_727df8dd.jpg" alt=""></div>
+     <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.50_46b86191.jpg" alt=""></div>
+     <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.49_b2fc5212.jpg" alt=""></div>
+     <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.49_8568b74f.jpg" alt=""></div>
+     <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.38.51_0db8c736.jpg" alt=""></div>
+     <div class="slide"><img src="Imagem do WhatsApp de 2025-08-02 à(s) 20.39.33_23523e7f.jpg" alt=""></div>
+  </div>
+
+  <button id="botao-confirmar" class="button-confirmar" style="display: none;">Confirmar Presença</button>
+
+  <div class="content" id="convite" style="display: none;">
+    <h2>Você está convidado!</h2>
+    <p>Chegar aos 25 anos é olhar para trás com gratidão por cada passo dado e, ao mesmo tempo, enxergar à frente um mundo cheio de novas possibilidades.<br><br>
+    É celebrar cada sorriso, cada aprendizado e cada pessoa que fez parte dessa caminhada tão especial.<br><br>
+    E nada faria mais sentido do que viver este momento ao lado de quem torna minha vida mais feliz: você! 💛<br><br>
+    🎉 Venha comemorar comigo meus 25 anos!<br>
+    Será um dia para brindar à vida, às amizades e aos sonhos!<br><br>
+    📅 <strong>Data:</strong> 23/08/2025<br>
+    📍 <strong>Local:</strong> Chácara do Frangão, Sentido ao Sampaio<br>
+    ⏰ <strong>Hora:</strong> 16:00</p>
+  </div>
+
+  <script>
+  const slides = document.querySelectorAll(".slide");
+  const botaoConfirmar = document.getElementById("botao-confirmar");
+  const convite = document.getElementById("convite");
+  let currentSlide = 0;
+
+  function nextSlide() {
+    slides[currentSlide].classList.remove("active");
+    currentSlide++;
+
+    if (currentSlide < slides.length) {
+      slides[currentSlide].classList.add("active");
+    } else {
+      // Exibe o último slide e o botão
+      slides[slides.length - 1].classList.add("active");
+      botaoConfirmar.style.display = "block";
+    }
+  }
+
+  // Alterna os slides automaticamente a cada 2.5 segundos
+  const slideInterval = setInterval(() => {
+    if (currentSlide < slides.length) {
+      nextSlide();
+    } else {
+      clearInterval(slideInterval); // Parar quando acabar
+    }
+  }, 2500);
+
+  botaoConfirmar.addEventListener("click", () => {
+    botaoConfirmar.style.display = "none";
+    convite.style.display = "block";
+    convite.scrollIntoView({ behavior: "smooth" });
+  });
+</script>
+
